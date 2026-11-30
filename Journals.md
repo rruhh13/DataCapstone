@@ -32,3 +32,15 @@ Not much capstone work this week. Job applications and an interview took over mo
 
 ## Week 7
 This week was frustrating. FastF1 suddenly stopped working because the F1 live timing archive got locked, and every request was giving me an error. I spent some time trying to fix it before figuring out it was not my code. After looking around I found OpenF1, which is a free API with data from 2023 onwards. So I decided to switch my data source and limit the project to 2023 to 2026.
+
+
+## Week 8
+Not a good week for the capstone. I had more interviews and follow ups with companies, so I could not really work on the project. Also Barca lost to Real Madrid and PSG, so the week was not going well in general. But Barca always comes back, so I am not worried. Next week I will get back to it.
+
+
+## Week 9
+This week I finally got back to work. I rewrote my code to use OpenF1 and started finding the Safety Car periods from the race control messages. It was harder than I expected because there were a lot of cases to handle, like Virtual Safety Cars, red flags, and races ending under the Safety Car. Took some time but got it working. Feels good to be back on track.
+
+
+## Week 10
+This week I ran the code for all 90 races from 2023 to 2026. It took a while because the API only lets you make a limited number of calls, so I saved all the raw data on my laptop so I don't have to pull it again. Found 60 Safety Car events in 43 races. Also found a funny bug where "CHEQUERED FLAG" was counted as a red flag because it has "RED FLAG" inside it. Fixed that too.
