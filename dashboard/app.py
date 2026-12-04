@@ -136,7 +136,8 @@ if not DB_FILE.exists():
 all_seasons = query("select distinct season from race order by season")["season"].tolist()
 
 #header and filters
-left, right = st.columns([2.2, 1.7])
+#empty middle column keeps the seasons box smaller
+left, space, right = st.columns([2.2, 0.7, 1.1])
 with left:
     html('<div class="title">Safety Car <span>Impact</span></div>')
     #short intro for people who dont watch f1
