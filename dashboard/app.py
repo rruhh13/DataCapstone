@@ -136,14 +136,15 @@ if not DB_FILE.exists():
 all_seasons = query("select distinct season from race order by season")["season"].tolist()
 
 #header and filters
-left, mid, right = st.columns([2.2, 1.7, 0.7])
+left, right = st.columns([2.2, 1.7])
 with left:
     html('<div class="title">Safety Car <span>Impact</span></div>')
     #short intro for people who dont watch f1
     intro = "When there is a crash or danger on track, a safety car comes out and every car has to slow down and line up behind it. That squeezes the gaps between drivers. Who does it help?"
     html(f'<p class="intro">{intro}</p>')
-seasons = mid.multiselect("Seasons", all_seasons, default=all_seasons)
-min_sc = right.number_input("Drivers with at least __ safety cars", min_value=1, max_value=40, value=8, step=1)
+seasons = right.multiselect("Seasons", all_seasons, default=all_seasons)
+#drivers need at least this many safety cars to show in the list
+min_sc = 8
 
 if len(seasons) == 0:
     st.warning("Pick at least one season")
