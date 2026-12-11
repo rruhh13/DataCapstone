@@ -450,7 +450,7 @@ with tab3:
                                  labelFont="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif", labelFontSize=14, labelFontWeight=600,
                                  titleColor=GREY, titleFont="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif", titleFontSize=14)
                  .configure_legend(labelColor=INK, labelFont="Barlow Semi Condensed, Arial Narrow, Arial, sans-serif", labelFontSize=14))
-        st.altair_chart(chart, width="stretch", theme=None)
+        st.altair_chart(chart, use_container_width=True, theme=None)
 
         out_list = rows[rows["position_gain"].isna()]["driver"].tolist()
         if len(out_list) > 0:
