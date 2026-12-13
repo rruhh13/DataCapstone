@@ -44,3 +44,19 @@ This week I finally got back to work. I rewrote my code to use OpenF1 and starte
 
 ## Week 10
 This week I ran the code for all 90 races from 2023 to 2026. It took a while because the API only lets you make a limited number of calls, so I saved all the raw data on my laptop so I don't have to pull it again. Found 60 Safety Car events in 43 races. Also found a funny bug where "CHEQUERED FLAG" was counted as a red flag because it has "RED FLAG" inside it. Fixed that too.
+
+
+## Week 11
+This week I made the sqlite database. Made tables for races, safety cars, driver results and team colors, and added some views so it is easier to get the numbers for the dashboard. Started seeing some cool results. Drivers in 16th or lower gain a little more than one place per safety car, and the top 3 actually lose places.
+
+
+## Week 12
+Worked on the dashboard design this week. I made a few mockups first and picked the race programme one because it looked the most like F1. Then started building it in Streamlit. Never thought fonts and layout would take more time than the charts but they did.
+
+
+## Week 13
+Thanksgiving week so not too much work. I cleaned up my code to make it simpler and pushed the data and database to GitHub. Also showed the dashboard to my professor. He said people who don't watch F1 won't understand some words like "pitted" or "P16", so I changed everything to simple words.
+
+
+## Week 14
+Put the dashboard online with Streamlit Cloud, so now anyone can open it with a link. Had a dry run with my professor and got more feedback, split it into tabs and tell more of a story. Added the tabs and made my slides for the final presentation. Nice to see everything finally coming together.
